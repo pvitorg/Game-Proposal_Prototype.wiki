@@ -1,3 +1,3 @@
-Gameplay Overview
-User Interface
-Controls
+* Gameplay Overview
+* User Interface
+* Controls
