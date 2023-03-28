@@ -1,4 +1,4 @@
-* * Project Duration: 
+* Project Duration: 
 Start:27/0723/2023 
 Finish: 26/03/2023
 
